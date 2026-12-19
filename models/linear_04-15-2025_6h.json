@@ -1,0 +1,21 @@
+{
+  "run": "04-15-2025",
+  "features": [
+    "recent_rate",
+    "attenuation",
+    "elapsed_h",
+    "temperature",
+    "illumination"
+  ],
+  "horizon": 6,
+  "sklearn_version": "1.9.1",
+  "model": "Linear",
+  "parameters": {
+    "copy_X": true,
+    "fit_intercept": true,
+    "n_jobs": null,
+    "positive": false,
+    "tol": 1e-06
+  },
+  "training_end": "2025-04-20T21:49:47.001178"
+}

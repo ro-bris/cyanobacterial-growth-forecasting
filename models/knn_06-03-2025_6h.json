@@ -1,0 +1,24 @@
+{
+  "run": "06-03-2025",
+  "features": [
+    "recent_rate",
+    "attenuation",
+    "elapsed_h",
+    "temperature",
+    "illumination"
+  ],
+  "horizon": 6,
+  "sklearn_version": "1.9.1",
+  "model": "KNN",
+  "parameters": {
+    "algorithm": "auto",
+    "leaf_size": 30,
+    "metric": "minkowski",
+    "metric_params": null,
+    "n_jobs": null,
+    "n_neighbors": 5,
+    "p": 2,
+    "weights": "uniform"
+  },
+  "training_end": "2025-06-08T17:58:47.143480"
+}
